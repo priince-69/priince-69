@@ -1,48 +1,173 @@
-<h1 align="center">Hi 👋, I'm Prince Kumar</h1>
-<h3 align="center">Full-Stack Developer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=priince-69&label=Profile%20views&color=0e75b6&style=flat" alt="priince-69" /> </p>
+# Hey, I'm Prince Kumar 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=priince-69" alt="priince-69" /></a> </p>
+### Full-Stack Developer · MERN Stack · AI/LLM Enthusiast
 
-<p align="left"> <a href="https://twitter.com/priiiince69" target="blank"><img src="https://img.shields.io/twitter/follow/priiiince69?logo=twitter&style=for-the-badge" alt="priiiince69" /></a> </p>
+Building useful products, exploring intelligent systems, and turning ideas into reliable software.
 
-- 🔭 I’m currently working on [smart-job-portal](https://github.com/priince-69/Smart-Job-Portal)
+[![Portfolio](https://img.shields.io/badge/Portfolio-princeinfo.xyz-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://www.princeinfo.xyz/)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princekumar6948329@gmail.com)
+[![GitHub followers](https://img.shields.io/github/followers/priince-69?style=for-the-badge&logo=github&label=Followers)](https://github.com/priince-69)
 
-- 🌱 I’m currently learning **Next.js**
+![Profile views](https://komarev.com/ghpvc/?username=priince-69&style=flat-square&color=6366f1)
 
-- 👯 I’m looking to collaborate on [FixUp](https://github.com/priince-69/cooperative-marketplace)
+</div>
 
-- 🤝 I’m looking for help with [FixUp](https://github.com/priince-69/cooperative-marketplace)
+---
 
-- 👨‍💻 All of my projects are available at [https://www.princeinfo.xyz/](https://www.princeinfo.xyz/)
+## 👨‍💻 About Me
 
-- 💬 Ask me about **Full-Stack Development · MERN Stack · React.js · Node.js · TypeScript · AI/LLM · LangChain · LangGraph · RAG · MongoDB · AWS · Docker · DSA**
+- 🔭 Currently working on **[Smart Job Portal](https://github.com/priince-69/Smart-Job-Portal)**
+- 🌱 Currently learning **Next.js**
+- 🤝 Looking to collaborate on **[FixUp](https://github.com/priince-69/cooperative-marketplace)**
+- 💬 Ask me about **Full-Stack Development, MERN, React, Node.js, TypeScript, AI/LLMs, LangChain, LangGraph, RAG, MongoDB, AWS, Docker, and DSA**
+- 🌐 Portfolio: **[www.princeinfo.xyz](https://www.princeinfo.xyz/)**
+- 📫 Email: **[princekumar6948329@gmail.com](mailto:princekumar6948329@gmail.com)**
+- 📄 [View my resume](https://drive.google.com/file/d/1WSogRkUtGubOyypolu7vnFhsoaN7muiZ/view)
+- ⚡ Fun fact: Always curious about how things work behind the scenes.
 
-- 📫 How to reach me **princekumar6948329@gmail.com**
+---
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1WSogRkUtGubOyypolu7vnFhsoaN7muiZ/view?usp=sharing](https://drive.google.com/file/d/1WSogRkUtGubOyypolu7vnFhsoaN7muiZ/view?usp=sharing)
+## 🚀 Featured Projects
 
-- ⚡ Fun fact **💡 Always curious about how things work behind the scenes.**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Smart Job Portal</h3>
+      <p align="center">
+        <a href="https://github.com/priince-69/Smart-Job-Portal">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=priince-69&repo=Smart-Job-Portal&theme=tokyonight&hide_border=true" alt="Smart Job Portal repository card" />
+        </a>
+      </p>
+      <p align="center">A project I'm currently working on.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">FixUp</h3>
+      <p align="center">
+        <a href="https://github.com/priince-69/cooperative-marketplace">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=priince-69&repo=cooperative-marketplace&theme=tokyonight&hide_border=true" alt="FixUp repository card" />
+        </a>
+      </p>
+      <p align="center">A project I'm looking to collaborate on.</p>
+    </td>
+  </tr>
+</table>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/priiiince69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="priiiince69" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/prince-kumar-webdev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="prince-kumar-webdev" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/https://stackoverflow.com/users/31702830/prince-kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="https://stackoverflow.com/users/31702830/prince-kumar" height="30" width="40" /></a>
-<a href="https://instagram.com/priiince.69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="priiince.69" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/princekumar69481" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="princekumar69481" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/tle_enjoyer_69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="tle_enjoyer_69" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/priince-6-9/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/priince-6-9/" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/priince69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="priince69" height="30" width="40" /></a>
-<a href="https://discord.gg/9Qgsy8STP" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="9Qgsy8STP" height="30" width="40" /></a>
-</p>
+> Want to explore more? Visit my **[portfolio](https://www.princeinfo.xyz/)** or browse **[all my repositories](https://github.com/priince-69?tab=repositories)**.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=priince-69&show_icons=true&locale=en&layout=compact" alt="priince-69" /></p>
+## 📊 GitHub Analytics
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=priince-69&show_icons=true&locale=en" alt="priince-69" /></p>
+<div align="center">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=priince-69&" alt="priince-69" /></p>
+<!-- The stats service reports public-repository activity by default. -->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=priince-69&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true&rank_icon=github" alt="Prince's GitHub statistics" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priince-69&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=priince-69&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<br/>
+
+<!-- Public repository count from GitHub's public user profile API. -->
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpriince-69&query=%24.public_repos&label=Public%20repositories&logo=github&style=for-the-badge&color=6366f1" alt="Public repository count" />
+
+</div>
+
+### 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=priince-69&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+The snake graphic is generated by a GitHub Actions workflow in this repository. Follow the setup steps below once to enable it.
+
+<div align="center">
+
+![Contribution snake](https://raw.githubusercontent.com/priince-69/priince-69/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+---
+
+## 🧰 Languages, Frameworks & Tools
+
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=111)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+
+### Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-111?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111)
+
+### AI, Cloud & Developer Tools
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=priince-69&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-kumar-webdev)
+[![Twitter](https://img.shields.io/badge/Twitter-@priiiince69-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/priiiince69)
+[![Instagram](https://img.shields.io/badge/Instagram-@priiince.69-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/priiince.69)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Prince%20Kumar-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/31702830/prince-kumar)
+[![LeetCode](https://img.shields.io/badge/LeetCode-priince--6--9-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/priince-6-9/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-princekumar69481-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/princekumar69481)
+[![Codeforces](https://img.shields.io/badge/Codeforces-tle__enjoyer__69-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/tle_enjoyer_69)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-priince69-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/priince69)
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+*If you find something interesting, feel free to explore my repositories or connect with me.*
+
+</div>
